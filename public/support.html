@@ -56,10 +56,16 @@
 
         .glass { background: rgba(255, 255, 255, 0.2); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.3); }
         .dark .glass { background: rgba(0, 0, 0, 0.3); border: 1px solid rgba(255, 255, 255, 0.1); }
+
+        /* Force all text inside glass to white in dark mode (overrides Tailwind stone classes) */
+        .dark .glass, .dark .glass * {
+            color: rgba(255, 255, 255, 0.95) !important;
+        }
         
         /* Glass styling for media query dark mode too */
         @media (prefers-color-scheme: dark) {
             .glass { background: rgba(0, 0, 0, 0.3); border: 1px solid rgba(255, 255, 255, 0.1); }
+            .glass, .glass * { color: rgba(255, 255, 255, 0.95) !important; }
         }
     </style>
 </head>

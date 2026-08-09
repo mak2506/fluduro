@@ -1,4 +1,4 @@
-# Fluduro | A ChatGPT App Learning Project
+# Fluduro | A ChatGPT App Project
 
 Fluduro is a simple personality-to-flower quiz application. This project was built to explore the **OpenAI Apps SDK** and the **Model Context Protocol (MCP)** by creating interactive widgets directly inside ChatGPT.
 
